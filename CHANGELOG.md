@@ -13,7 +13,7 @@ O que mudou em cada versão, da mais nova para a mais antiga. A sua aparece em *
 
 **No Windows, em teste**
 
-- Primeiro instalador, para Windows 10 e 11 com processador comum (não ARM). Ele instala só na sua conta e não pede administrador.
+- Primeiro instalador, para Windows 10 e 11 com processador comum (não ARM). Ele instala só na sua conta e não pede administrador. O download é separado do Mac, como [versão de teste](https://github.com/Giyuulol/fin-app/releases/tag/v0.3.0-windows-teste).
 - Tem as páginas **Jogar**, **Mouse** e **Ajustes**, com os mesmos ajustes do mouse que há no Mac, e avisa se “Aprimorar precisão do ponteiro” está ligada.
 - Ainda não tem os testes do mouse, o modo jogo, o resumo da partida nem os perfis por app.
 - O instalador foi testado num Windows sem mouse, e o app com um mouse simulado. Ninguém usou ainda num PC com um V8 de verdade.

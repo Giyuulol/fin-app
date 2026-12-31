@@ -9,7 +9,7 @@ App para Mac que controla o mouse **Attack Shark V8**, feito para jogar. Ele fic
 | Sistema | Arquivo |
 |---|---|
 | Mac com chip da Apple (M1 ou mais novo), macOS 14 ou mais novo | [**Fin-Mac.dmg**](https://github.com/Giyuulol/fin-app/releases/latest/download/Fin-Mac.dmg) |
-| Windows 10 ou 11, processador comum (não ARM) | Em teste, sem download aberto. O instalador foi testado num Windows sem mouse, e o app com um mouse simulado. Ninguém usou ainda o Fin num PC com um V8 de verdade. |
+| Windows 10 ou 11, processador comum (não ARM) | [**Fin-Windows.zip**](https://github.com/Giyuulol/fin-app/releases/download/v0.3.0-windows-teste/Fin-Windows.zip), **versão de teste**. Ninguém usou ainda num PC com um V8 de verdade: [leia antes](#testar-no-windows). |
 
 O Fin funciona só com o Attack Shark V8, no cabo ou no dongle. Até agora foi usado de verdade no macOS 27. Não roda em Mac com processador Intel.
 
@@ -62,7 +62,22 @@ Seus ajustes, perfis e partidas continuam guardados.
 3. Rode os dois comandos `tccutil` acima e jogue o Fin no Lixo.
 4. Para apagar também os dados, jogue no Lixo as pastas `~/Library/Application Support/Fin` e `~/Library/Logs/Fin`. Os backups do mouse ficam na primeira.
 
+## Testar no Windows
+
+O Fin para Windows é uma **versão de teste**. O instalador foi testado num Windows sem mouse, e o app com um mouse simulado. Ninguém usou ainda num PC com um V8 de verdade. Se você tem os dois, o seu teste ajuda muito.
+
+1. Baixe o [Fin-Windows.zip](https://github.com/Giyuulol/fin-app/releases/download/v0.3.0-windows-teste/Fin-Windows.zip) e extraia na pasta Downloads.
+2. Abra o `Como-testar.html` antes do instalador. É o [guia de teste](guia-de-teste-no-windows.md): explica como conferir o arquivo, instalar, testar e desfazer.
+3. Conte como foi em [Issues](https://github.com/Giyuulol/fin-app/issues), mesmo que dê tudo certo.
+
+O Windows avisa que não conhece quem fez o app, porque o Fin não tem assinatura paga. Em alguns PCs, ele pode bloquear de vez. Não desligue nenhuma proteção por causa do Fin.
+
+Tem as páginas Jogar, Mouse e Ajustes. Ainda não tem os testes do mouse, o modo jogo, o resumo da partida nem os perfis por app.
+
 ## O que ele faz
+
+Esta lista é do Mac. No Windows, veja [o que já tem](#testar-no-windows).
+
 
 - **Mouse:** DPI, frequência de relatório até 8000 Hz, distância de levantamento, filtro de clique duplo, sensor, botões, energia e os quatro perfis.
 - **Jogar:** confere tudo o que atrapalha na hora do jogo e corrige com um clique, sempre depois de mostrar o que vai mudar.
