@@ -1,6 +1,6 @@
 # Fin
 
-App para Mac que controla o mouse **Attack Shark V8**, feito para jogar. Ele fica na barra de menus, ajusta o mouse e mostra o que pode melhorar antes da partida.
+App para Mac que controla o mouse **Attack Shark V8**, feito para jogar. Ele fica na barra de menus, ajusta o mouse e mostra o que pode melhorar antes da partida. Uma versão para Windows está em teste.
 
 ![Janela do Fin com dados de exemplo: DPI em uso, verificações e a última partida](imagens/fin.png)
 
@@ -9,9 +9,11 @@ App para Mac que controla o mouse **Attack Shark V8**, feito para jogar. Ele fic
 | Sistema | Arquivo |
 |---|---|
 | Mac com chip da Apple (M1 ou mais novo), macOS 14 ou mais novo | [**Fin-Mac.dmg**](https://github.com/Giyuulol/fin-app/releases/latest/download/Fin-Mac.dmg) |
-| Windows | Ainda não há. O Fin já compila no Windows, mas ainda não conversa com o mouse por lá. |
+| Windows 10 ou 11, processador comum (não ARM) | Em teste, sem download aberto. O instalador foi testado num Windows sem mouse, e o app com um mouse simulado. Ninguém usou ainda o Fin num PC com um V8 de verdade. |
 
 O Fin funciona só com o Attack Shark V8, no cabo ou no dongle. Até agora foi usado de verdade no macOS 27. Não roda em Mac com processador Intel.
+
+O que mudou em cada versão está em [Novidades](CHANGELOG.md).
 
 ## Instalar no Mac
 
@@ -79,7 +81,8 @@ Seus ajustes, perfis e partidas continuam guardados.
 ## Algo deu errado?
 
 - **O Fin não acha o mouse:** confira a permissão de Monitoramento de Entrada. Se ela já está ligada, feche o Fin e abra de novo.
-- **Para relatar um problema:** abra um relato em [Issues](https://github.com/Giyuulol/fin-app/issues). Ele é público. Diga a versão, que aparece em **Ajustes › Geral**, e o que você estava fazendo. O arquivo de diagnóstico está em **Ajustes › Registros**. Não mande os arquivos da pasta `backups`: eles levam o número de série do seu mouse.
+- **O Fin diz que encontrou outro mouse:** ele só funciona com o V8 e não mexe em outros modelos.
+- **Para relatar um problema:** abra um relato em [Issues](https://github.com/Giyuulol/fin-app/issues). Ele é público. Diga o que você estava fazendo e cole o texto de **Ajustes › Registros › Copiar diagnóstico**, que existe desde a versão 0.3.0. Ele leva a versão e os últimos problemas, sem o número de série do mouse nem o nome da sua conta, e você o vê antes de copiar. Não mande os arquivos da pasta `backups`: eles levam o número de série do seu mouse.
 
 ## Licenças
 
