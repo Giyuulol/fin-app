@@ -102,5 +102,3 @@ Esta lista é do Mac. No Windows, veja [o que já tem](#testar-no-windows).
 ## Licenças
 
 O Fin usa bibliotecas de outras pessoas. Os avisos delas vão dentro do app: no Finder, clique no Fin com a tecla Control, escolha **Mostrar Conteúdo do Pacote** e abra `Contents/Resources/licences`.
-
-O Fin não é um produto oficial e não tem ligação com a Attack Shark.

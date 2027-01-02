@@ -39,10 +39,6 @@ Anote sim ou não, e o que apareceu de diferente. Se der tudo certo, conte tamb�
 
 Durante o teste, não aceite nenhuma atualização de firmware do mouse no programa da Attack Shark: ninguém testou o Fin com um firmware novo.
 
-## Jogos com anticheat
-
-Ninguém verificou se algum anticheat reclama do Fin. Ele não lê nem altera o jogo, mas isso não é garantia. Se não quiser arriscar, feche o Fin antes de jogar: clique no ícone dele perto do relógio e em “Sair”. O que você ajustou fica gravado no mouse.
-
 ## Como desfazer
 
 Em “Ajustes”, na parte “Backups”, escolha o backup mais antigo e clique em “Restaurar…”. O mouse volta a ser como era antes do primeiro ajuste.
